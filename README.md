@@ -61,16 +61,6 @@ cd weather-forecast-app
 - Form input validation prevents invalid lat/lon values from being submitted
 
 
-## Deployment
-
-The app is deployed on Fly.io at: https://weather-forecast-app.fly.dev
-
-**Notes about deployment:**
-
-- The app listens on port 8080 as required by Fly.io
-- Machines may auto-stop when idle (free tier), causing a brief "cold start" delay on first access
-- PostgreSQL is used in production via Fly.io Managed Postgres
-- SSL and environment variables are properly configured for production use
 
 
 ## Technologies Used
